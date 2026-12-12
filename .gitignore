@@ -1,0 +1,14 @@
+.DS_Store
+._*
+/Build/
+/deps/
+/Releases/
+*.app/
+*.kext/
+*.log
+*.dSYM/
+.env
+.env.*
+*.p12
+*.key
+*.mobileprovision
